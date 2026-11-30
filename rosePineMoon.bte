@@ -1,0 +1,336 @@
+Gradient: false
+
+Note FX Chain 1: #908caa
+Note FX Chain 2: #3e8fb0
+Note FX Chain 3: #9ccfd8
+Note FX Chain 4: #f6c177
+Note FX Chain 5: #eb6f92
+Note FX Chain 6: #c4a7e7
+Note FX Chain 7: #3e8fb0
+Note FX Chain 8: #9ccfd8
+
+Piano Roll Black Key: #191724
+Piano Roll White Key: #e0def4
+
+EQ Band 1: #eb6f92
+EQ Band 2: #eb6f92
+EQ Band 3: #ea9a97
+EQ Band 4: #f6c177
+EQ Band 5: #9ccfd8
+EQ Band 6: #3e8fb0
+EQ Band 7: #908caa
+EQ Band 8: #908caa
+EQ Curve Line: #e0def4
+
+Sampler White Key (Active): #e0def4
+Sampler White Key (Inactive): #908caa
+Sampler White Key (Pressed): #9ccfd8
+Sampler Black Key (Active): #191724
+Sampler Black Key (Inactive): #393552
+Sampler Black Key (Pressed): #9ccfd8
+Sampler Octave Text: #191724
+
+Dynamics Background: #2a273f
+Dynamics Grid Line: #908caa
+Dynamics Center Line: #9ccfd877
+Dynamics Input Line: #ea9a97
+Dynamics Meter Line: #9ccfd8
+
+Tuner Background: #1f1d2e
+Tuner Tick (Dim): #393552
+Tuner Tick (Bright): #908caa
+Tuner In Tune: #9ccfd8
+Tuner Close: #f6c177
+Tuner Far: #eb6f92
+
+Deactivated Overlay: #19172480
+
+Top Level Timeline Background: #6e6a86
+Dark Timeline Background: #1f1d2e
+Light Timeline Background: #2a273f
+Irrelevant Timeline Background: #191724
+Timeline Background Pattern: #191724
+Timeline Primary Grid: #e0def460
+Timeline Secondary Grid: #6e6a8660
+
+Abstract Button Pressed Background: #393552
+Abstract Button Selected Background: #44415a
+Abstract Button Stroke: #2a273f
+Abstract Button Unselected Background: #6e6a86
+Accent: #19172400
+Accent (default): #3e8fb0
+Accent (hitech): #3e8fb0
+Activation Green: #9ccfd8
+Activation Red: #eb6f92
+Activation Yellow: #f6c177
+Active Inverted Toggle Icon (Playing): #c4a7e740
+Active Toggle Icon (Playing): #c4a7e740
+Add Modulation Button Color: #c4a7e7
+Analyzed Beat Color: #3e8fb0
+Arranger Automation Curve Fill Color: #19172400
+Audio connection in modular environment: #eb6f92
+Audio Event Background: #232136
+Audio Event Boundary: #e0def4
+Audio Event Waveform: #908caa
+Audio64 connection in modular environment: #c4a7e7
+Automation button glow color: #c4a7e740
+Automation Chooser Background: #19172400
+Automation Color: #c4a7e740
+Background color of the modular environment.: #232136
+Beat Marker Color: #9ccfd8
+Bitwig 8-Track: #9ccfd8
+Bitwig 16-Track: #3e8fb0
+Bitwig CI: #eb6f92
+Bitwig Essentials: #ea9a97
+Bitwig Mint: #9ccfd8
+Bitwig Producer: #f6c177
+Bitwig Red: #eb6f92
+Black: #191724
+Brighter: #6e6a86
+Button background: #2a273ff0
+Button in tree background: #2a273f
+Button stroke: #2a273f00
+Checkbox background: #6e6a8680
+Clip Automation Button Color: #c4a7e7
+Clip Content Automation Fill Color: #19172400
+Clip Content Automation Stroke Color: #3e8fb0
+Clip Expression Background Color: #2a273f
+Close button mouse over background: #232136a6
+Close button pressed background: #23213699
+Color bar button fill color: #1917243c
+Color of stroke between tabs: #19172400
+Color of unselected tabs: #19172400
+Comp fill: #3e8fb078
+Compressed Audio Port in modular environment: #c4a7e7
+Dark offset for automation/channel bar: #19172433
+Dark Panel Sub-frame Fill: #232136
+Dark Panel Sub-frame Stroke: #2a273f
+Dark Text: #232136
+Dark tree background (selected): #393552
+Dark tree background (standby selected): #44415a
+Dark tree hover background change: #e0def40a
+Dark tree selection frame: #19172400
+Dark tree separator: #6e6a86
+Dark tree text: #e0def4
+Dark tree text (selected): #e0def4
+Default text: #e0def4
+Device Header: #2a273f
+Device Header (selected): #393552
+Device Locked Overlay: #3e8fb080
+Device Tint Future: #c4a7e764
+Device Tint Military: #9ccfd847
+Device Tint Retro: #ea9a9752
+Display Background: #232136
+Display Background (error): #eb6f92
+Display Loop Markers: #c4a7e7
+Display Start/End Markers: #f6c177
+Display Stroke: #1917243c
+Display Waveform: #c4a7e7
+Drop Indicator: #e0def4
+Error Text: #eb6f92c8
+Event connection in modular environment: #3e8fb0
+External file icon: #f6c177
+External file text: #f6c177
+Field background: #908caa
+Found file icon: #19172400
+Found file text: #f6c177
+Frame color of selection cursor in the tree.: #19172400
+Frame color of selection cursor in the tree. (standby): #19172400
+Grey 0: #1f1d2e
+Grey 1: #1f1d2e
+Grey 2: #2a273f
+Grey 3: #2a273f
+Grey 4: #2a273f
+Grey 5: #2a273f
+Grey 6: #3e8fb0
+Grey Display Background: #2a283e
+Grid Line (Primary): #e0def4a0
+Grid Line (Secondary): #e0def450
+Header Loop Region Background: #c4a7e740
+Header Time Selection Across All Lanes Fill: #6e6a86c8
+Header Time Selection Across All Lanes Stroke: #e0def4
+Header Time Selection Cursor Stroke: #e0def4
+Header Time Selection Fill: #908caac8
+Header Time Selection Standby Cursor Stroke: #908caa
+Header Time Selection Standby Fill: #e0def406
+Header Time Selection Standby Stroke: #908caa
+Header Time Selection Stroke: #e0def4
+Hitcount background: #6e6a867f
+Hitcount text color: #e0def47f
+Icon Frame: #19172400
+Implicit On (subtle): #c4a7e7
+Insert preview time: #e0def4d0
+Inverted Selected Borderless Button background: #2a273f
+Invoke Action Background: #2a273f
+Invoke Action Category: #908caa
+Invoke Action Text: #e0def4
+Knob Body: #19172400
+Knob Body Darkest: #232136
+Knob Body Lighter: #232136
+Knob Body Lightest: #2a273f
+Knob Emboss Highlight: #232136
+Knob Emboss Shadow: #232136
+Knob Line: #e0def4
+Knob Line Dark: #e0def4
+Knob Stroke: #2a273f
+Knob Value Background: #19172400
+Knob Value Background (dark): #19172400
+Knob Value Color: #c4a7e7
+Launcher Mapping Indication: #6e6a86
+Led Off: #6e6a86
+Led On: #eb6f92
+Light offset for automation/channel bar: #e0def44c
+Light Separator Line: #6e6a86
+Light Text: #e0def4
+Light Tooltip Background: #908caa
+Lighter Text: #e0def4
+Link Text: #eb6f92
+Link Text Rollover: #19172400
+List Item Background: #908caa
+List Separator: #6e6a86
+Loop Region Background: #e0def4
+Loop Region Fill: #393552
+Loop Region Selected Fill: #44415a
+Loop Region Selected Stroke: #e0def4
+Loop Region Stroke: #908caa
+Mapping: #9ccfd8
+Mapping indication 1: #eb6f92
+Mapping indication 2: #ea9a97
+Mapping indication 3: #f6c177
+Mapping indication 4: #9ccfd8
+Mapping indication 5: #3e8fb0
+Mapping indication 6: #9ccfd8
+Mapping indication 7: #c4a7e7
+Mapping indication 8: #c4a7e7
+Medium Light Text: #e0def4b4
+Menu background: #2a273f
+Menu description text: #6e6a86
+Menu Icon: #908caa
+Menu separator: #6e6a86
+Menu stroke: #393552
+Menu text: #e0def4
+Meter Clipping: #eb6f92
+Meter Gain Reduction: #c4a7e7
+Meter Hitech: #c4a7e7
+Meter Hitech Background: #2a273f
+Meter Muted: #6e6a86
+Meter Normal: #c4a7e7
+Meter Red: #c4a7e7
+Meter Yellow: #e0def4
+Missing file icon: #eb6f92
+Missing file text: #44415a
+Modern Dark Scrollbar Handle (active): #232136
+Modern Dark Scrollbar Handle (inactive): #232136aa
+Modern Scrollbar Background (active): #c4a7e740
+Modern Scrollbar Handle (active): #c4a7e7
+Modern Scrollbar Handle (inactive): #6e6a8664
+Modulation Mapping Background (monophonic): #9ccfd832
+Modulation Mapping Background (polyphonic): #c4a7e7
+Modulation Mapping Color: #c4a7e7
+Modulation Mapping Color (polyphonic): #3e8fb0
+Modulation Mapping Color (subtractive): #c4a7e7
+Monitoring buttons color: #f6c177
+Mouse Over Inverted Toggle Icon: #232136a0
+Mouse Over Toggle Icon: #908caa
+Multiply Modulation Button Color: #c4a7e7
+Muted by Audition: #1f1d2eb2
+Normal Inverted Toggle Icon: #232136a0
+Normal Toggle Icon: #6e6a86
+Note Expression Color: #f6c177
+Notification Background: #232136
+Notification Button Background: #1917247f
+Notification Error: #eb6f92
+Notification Normal: #e0def4
+Number field bar background: #3e8fb0
+OK Button background: #6e6a86
+Onset Color Max: #f6c177
+Onset Color Min: #ea9a97
+Panel Blue: #c4a7e7
+Panel Green: #9ccfd8
+Panel Lime: #f6c177
+Panel Mint: #3e8fb0
+Panel Orange: #ea9a97
+Panel Purple: #c4a7e7
+Panel Red: #eb6f92
+Panel Stroke (focused): #393552
+Panel Turquoise: #c4a7e7
+Panel Yellow: #f6c177
+Plugin missing: #eb6f92
+Polyphonic Desktop Object: #c4a7e7
+Popup insert: #6e6a86
+Popup Notification Background: #232136b4
+Popup overlay background color: #2a273fb4
+Pressed borderless button background: #19172400
+Pressed button background: #6e6a8680
+Pressed Inverted Toggle Icon: #232136
+Pressed Toggle Icon: #6e6a86
+Pressed view button background: #393552
+Progress background: #3e8fb055
+Progress bar: #3e8fb0
+Record button color: #eb6f92
+Record button color implicit: #eb6f92
+Record button glow color: #eb6f9240
+Record text color: #eb6f92
+Scrollbar: #6e6a86
+Scrollbar background: #39355200
+Selected borderless button background: #19172400
+Selected Dashboard Tree: #9ccfd8
+Selected Tree Item Background: #19172400
+Selected Tree Item Background (standby): #19172400
+Send (post) value color: #9ccfd8
+Send (pre) value color: #c4a7e7
+Shadow: #232136a0
+Slider background: #19172400
+Subtle Dark Text: #2a273f
+Subtle Light Text: #e0def478
+Subtler Light Text: #e0def43c
+The Grid (background): #1f1d2e
+The Grid (stroke): #2a273f
+Time Selection Across All Lanes Fill: #6e6a86
+Time Selection Across All Lanes Stroke: #e0def4
+Time Selection Cursor Stroke: #e0def4
+Time Selection Fill: #e0def430
+Time Selection Implicit Fill: #19172400
+Time Selection Inactive Fill: #e0def402
+Time Selection Inactive Stroke: #908caa
+Time Selection Not Selected Fill: #23213600
+Time Selection Not Selected Stroke: #908caa
+Time Selection Standby Cursor Stroke: #e0def4
+Time Selection Standby Fill: #e0def400
+Time Selection Standby Stroke: #908caa
+Time Selection Stroke: #e0def4
+Timeline Cue Marker: #c4a7e7
+Timeline edit tool chooser background: #2a273f
+Timeline Header Background Pattern: #232136
+Timeline Header Cue Marker: #c4a7e7
+Timeline Header Tooltip Background: #2a273fc8
+Timeline Header Tooltip Text: #e0def4
+Timeline Tooltip Background: #232136
+Timeline Tooltip Text: #e0def4
+Tooltip Background: #2a273f
+Tooltip Stroke: #6e6a86
+Track Automation Button Color: #c4a7e7
+Tree Item Background: #908caa
+Tree Separator: #393552
+Unselected Empty Automation Type Icon: #908caa
+Unselected Filled Automation Type Icon: #908caa
+User Automation Override Color: #3e8fb0
+User input text: #ea9a97
+View button background: #39355200
+Warning: #eb6f92
+White: #e0def4
+White Selection: #e0def4
+White Selection (standby): #e0def4
+Window background: #232136
+
+Active Panel stroke: #393552
+Hitech on: #c4a7e7
+Hole (dark): #1f1d2e
+Hole (medium): #2a273f
+On: #c4a7e7
+Panel body: #2a273f
+Selected Panel body: #c4a7e7
+Selection: #e0def4
+Standby selection: #e0def4
+Timeline Header Primary Grid: #e0def4
+Timeline Header Secondary Grid: #6e6a86
